@@ -23,3 +23,13 @@ The only required object to create a `ImmutableCommand.Builder` is a `CommandDat
 * **Permission Message**[setPermissionMessage(String)]: The message that the command sender receives if it doesn't has the permission required to execute the command
 * **Action**[setAction(Action)]: The action to execute when the command is called
 * **Parts**[addPart(CommandPart), setCommandParts(List)]: The arguments/parameters of the command
+Now, you can create a `ImmutableCommand.Builder` instance in the next way
+```java
+// You need a command data instance to do it
+ImmutableCommand.Builder commandBuilder = ImmutableCommand.builder(commandData);
+```
+On that class you can set all the previous described fields and after you have them set you create your command instance like this:
+```java
+// You need a command data instance to do it
+Command command = commandBuilder.build();
+```
