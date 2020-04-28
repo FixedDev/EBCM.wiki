@@ -30,3 +30,6 @@ CommandManager commandManager = new SimpleCommandManager(authorizer, messager, p
 ```
 ## Builder Api
 [Here!](https://github.com/FixedDev/EBCM/wiki/Builder-API)
+
+## Annotated Command API
+[Here!](https://github.com/FixedDev/EBCM/wiki/Annotated-Command-API)
