@@ -30,6 +30,5 @@ ImmutableCommand.Builder commandBuilder = ImmutableCommand.builder(commandData);
 ```
 On that class you can set all the previous described fields and after you have them set you create your command instance like this:
 ```java
-// You need a command data instance to do it
 Command command = commandBuilder.build();
 ```
