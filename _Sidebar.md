@@ -4,4 +4,5 @@
   * [[Command]]
 * [[Annotated Command API]]
   * [[@ACommand]]
+  * [[@SubCommandClasses]]
 ***
